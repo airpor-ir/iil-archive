@@ -1,0 +1,39 @@
+{
+  "arrivals": {
+    "IRM4584": {
+      "flight_number": "IRM4584",
+      "registration": "EP-MOI",
+      "type": "RJ1H",
+      "icao24": "7115e9",
+      "tracked_from": "2026-12-30T07:27:00+03:30",
+      "tracked_to": "2026-12-30T11:19:39+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "IRM4572": {
+      "flight_number": "IRM4572",
+      "registration": "EP-MET",
+      "type": null,
+      "icao24": "7334b4",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  },
+  "departures": {
+    "IRM4573": {
+      "flight_number": "IRM4573",
+      "registration": "EP-MET",
+      "type": null,
+      "icao24": "7334b4",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  }
+}
