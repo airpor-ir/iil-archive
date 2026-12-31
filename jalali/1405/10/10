@@ -13,15 +13,15 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T12:40:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-31T14:17:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "نشست14:17"
       },
       "belt": null,
       "board_registration": null,
@@ -29,7 +29,37 @@
       "first_seen": "2026-12-30T20:45:03+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T14:22:54+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T14:17:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "نشست14:17"
+              }
+            ]
+          }
+        }
+      ]
     }
   },
   "departures": {
@@ -49,12 +79,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Check-in Now",
-        "fa": "پذیرش مسافر"
+        "en": "Check-in Closed",
+        "fa": "پایان پذیرش مسافر"
       },
       "board_status": {
         "en": null,
-        "fa": "پذیرش مسافر"
+        "fa": "پایان پذیرش مسافر"
       },
       "gate": null,
       "check_in_text": "1-2",
@@ -133,6 +163,31 @@
             "check_in_text": [
               null,
               "1-2"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T14:22:54+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              },
+              {
+                "en": "Check-in Closed",
+                "fa": "پایان پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "پایان پذیرش مسافر"
+              }
             ]
           }
         }
