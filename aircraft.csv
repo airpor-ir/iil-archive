@@ -1,0 +1,6 @@
+direction,id,date,flight_number,registration,aircraft_type,icao24,tracked_from,tracked_to,sources
+arrivals,IRM4584,2026-12-30,IRM4584,EP-MOI,RJ1H,7115e9,2026-12-30T07:27:00+03:30,2026-12-30T11:19:39+03:30,flightradar24
+arrivals,IRM4572,2026-12-30,IRM4572,EP-MET,,7334b4,,,board THR
+departures,IRM4573,2026-12-30,IRM4573,EP-MET,,7334b4,,,board THR
+arrivals,IRM4572,2026-12-31,IRM4572,EP-MOH,,7335e8,,,board THR
+departures,IRM4573,2026-12-31,IRM4573,EP-MOH,,7335e8,,,board THR
